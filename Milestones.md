@@ -6,4 +6,4 @@ v4.0.0 (NoteIt!)
 + Auto `html`. You don't need to mention whether the event needs to be wrapped in `<span>` or `<a>` tag.
 + New data keys for event data, i.e., `notes` and `url`.
 + New recurring events.
-+ Demos for all types of views, YEARLY, WEEKLY, DAY and TODAY.
++ Demos for all types of views, `YEARLY`, `WEEKLY`, `DAY` and `TODAY`.
