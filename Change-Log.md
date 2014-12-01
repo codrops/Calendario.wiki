@@ -1,2 +1,2 @@
-Want to know more which version suits, or which version does your work just fine or just want to know. You'll find here every thing about the changes we have made. To know about the changes we are about to make in the next version, go to [Milestones]()
+Want to know more which version suits, or which version does your work just fine or just want to know. You'll find here every thing about the changes we have made. To know about the changes we are about to make in the next version, go to [Milestones](https://github.com/codrops/Calendario/wiki/Milestones)
 # Change Log
