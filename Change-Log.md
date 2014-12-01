@@ -1,2 +1,5 @@
-Want to know more which version suits, or which version does your work just fine or just want to know. You'll find here every thing about the changes we have made. To know about the changes we are about to make in the next version, go to [Milestones](https://github.com/codrops/Calendario/wiki/Milestones)
-# v1.0.0 (Sweet)
+Want to know more which version suits, or which version does your work just fine or just want to know. You'll find here every thing about the changes we have made. How to understand version. Ex: `3.1.0 (TimeOn!)`, 3 is the major version, 1 is the minor update, and 0 represents the revision of the minor update. And the (TimeOn!) is the major version name. To know about the changes we are about to make in the next version, go to [Milestones](https://github.com/codrops/Calendario/wiki/Milestones)
+# v1.0.0 (Sweet!)
+Nothing explains better than the [codrops article](http://tympanus.net/codrops/2012/11/27/calendario-a-flexible-calendar-plugin/)
+# v2.0.0 (More!)
+# v3.0.0 (TimeOn!)
