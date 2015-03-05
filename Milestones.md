@@ -7,3 +7,4 @@ v4.0.0 (NoteIt!)
 + New data keys for event data, i.e., `notes` and `url`.
 + New recurring events.
 + Demos for all types of views, `YEARLY`, `WEEKLY`, `DAY` and `TODAY`.
++ Event categories!
